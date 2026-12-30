@@ -91,8 +91,8 @@ Kurulumun oluşturduğu dosyalar:
 |---|---|
 | `~/Library/LaunchAgents/com.spoofdpiplus.agent.plist` | Açılışta başlayan servis |
 | `~/.config/spoofdpi-plus/config.toml` | SpoofDPI ayarları (Legacy'de yok) |
-| `~/Library/Application Support/SpoofDPIPlus/` | Gömülü SpoofDPI (yalnızca Legacy) |
-| `~/Library/Logs/SpoofDPIPlus/` | Günlükler |
+| `~/Library/Application Support/SpoofDPIPlus/` | Servis başlatıcısı; Legacy'de gömülü SpoofDPI |
+| `~/Library/Logs/SpoofDPIPlus/` | Günlükler (en fazla ~10 MB) |
 
 ### Komut satırı
 
@@ -242,8 +242,8 @@ Files created by the installation:
 |---|---|
 | `~/Library/LaunchAgents/com.spoofdpiplus.agent.plist` | Service that starts at login |
 | `~/.config/spoofdpi-plus/config.toml` | SpoofDPI settings (not used by Legacy) |
-| `~/Library/Application Support/SpoofDPIPlus/` | Bundled SpoofDPI (Legacy only) |
-| `~/Library/Logs/SpoofDPIPlus/` | Logs |
+| `~/Library/Application Support/SpoofDPIPlus/` | Service launcher; bundled SpoofDPI on Legacy |
+| `~/Library/Logs/SpoofDPIPlus/` | Logs (at most ~10 MB) |
 
 ### Command line
 
